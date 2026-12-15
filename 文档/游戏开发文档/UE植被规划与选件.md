@@ -1,5 +1,7 @@
 # UE 植被规划与选件（全文落档）
 
+落档日期：2026-12-14（全文落档，实施并入 leviyuan Phase 2）。
+
 > 来源视频：https://www.douyin.com/video/7701287177346501926
 > 原稿目录：`~/workspace/douyin-ue-vegetation/`，2026-12-14 ken 令植被全文一并补进游戏开发文档。
 > 后续状态：UE 植被实施已并入 leviyuan Phase 2，开发 D1 id 168 交付 R32 并已部署 https://game.jpedu.asia/ ；首批 24 件、3 套共享图集、草花 seed+density 0 B 基线、45 m 裁剪，待 ken 手机真机验帧率与观感。
