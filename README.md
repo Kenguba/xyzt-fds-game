@@ -1,5 +1,7 @@
 # FDSGAME
 
+> 现行世界观、总体架构与设计定版以 [`文档/游戏开发文档/开发文档总览.md`](文档/游戏开发文档/开发文档总览.md) 为准，按其文档地图分流查专题；本文下方 Locked design 为早期版本，与总览冲突时以总览为准。
+
 3D 打怪学日语游戏（手机 / Android 优先）。在自由探索的 3D 小岛上，听发音、认假名、打对怪通关。
 
 A 3D monster-fighting Japanese-learning game for mobile (Android first):
