@@ -114,7 +114,7 @@ ProjectSettings/     2022.3.50f1, Android 设置，包名 asia.jpedu.jpgame
 Builds run only on GitHub Actions — never on the control machine.
 
 1. **Unity 许可证（当前唯一卡点）**：仓库目前没有任何 Actions secrets，
-   GameCI 没有许可证就无法激活 Unity，打不了包。ken 需要先有自己的
+   GameCI 没有许可证就无法激活 Unity，打不了包。用户 需要先有自己的
    Unity 账号（unity.com 免费注册），之后流程是：
    运行 `Request Unity Activation File` 工作流得到 .alf → 在
    https://license.unity3d.com/manual 上传换 .ulf → 把 .ulf 全文存为
