@@ -27,7 +27,7 @@
 
 ## Agent 协作（按需）
 
-需要多 Agent / 子 Agent 协作时，先读 [`规范/协作与效率/README.md`](规范/协作与效率/README.md) 全文再派；多 Agent 口径只在该文件维护，本节不留本体。
+需要多 Agent / 子 Agent 协作时，先读主源仓 `Kenguba/useful-all` 的 协作与效率 规范全文再派（本仓暂未同步副本）；多 Agent 口径只在主源仓维护，本节不留本体。
 
 ## 双轨对账对照
 
