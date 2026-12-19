@@ -12,6 +12,7 @@
 | [`规范/性能优化/README.md`](规范/性能优化/README.md) | 帧率、LOD、分块、碰撞、uGUI | `stack_游戏3d.md` + `stack_界面.md` + `diff_性能优化.md` | 纯文档禁读 |
 | [`规范/统一风格style/README.md`](规范/统一风格style/README.md) | 令牌、间距、字阶、动效 | `diff_多语言风格.md`（`diff_差异化风格`：无） | 非 UI 禁读 |
 | [`规范/设计模型/README.md`](规范/设计模型/README.md) | 对象池、武器策略、组件抽取 | `diff_设计模型.md` | 一次性小改禁读 |
+| [`规范/网盘同步/README.md`](规范/网盘同步/README.md) | 同步/网盘/限流/待同步 | `diff`：无 | 非同步禁读 |
 
 ## 二、按需入口与目录
 
