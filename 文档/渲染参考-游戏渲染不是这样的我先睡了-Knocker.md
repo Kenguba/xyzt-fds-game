@@ -1,13 +1,19 @@
 # Knocker《游戏渲染不是这样的... 我先睡了》记录
 
-- 原始链接: https://v.douyin.com/tvV2TS3Uq6I/
-- 展开链接: https://www.iesdouyin.com/share/video/7721969875111371471/
+## 原链接
+
+- 抖音原始链接: https://v.douyin.com/tvV2TS3Uq6I/
+- 抖音展开链接: https://www.iesdouyin.com/share/video/7721969875111371471/
+- 网盘视频链接: https://drive.google.com/file/d/1vIhv5VTUhRqd8wDMVXYj8741TOpQK9Kq/view?usp=drivesdk
+- 网盘文件夹链接: https://drive.google.com/drive/folders/1CooqqzgXwn0LcPoqATBKn20u_QYad-A7
+- 文章仓库链接: https://github.com/Kenguba/xyzt-fds-game/blob/main/%E6%96%87%E6%A1%A3/%E6%B8%B2%E6%9F%93%E5%8F%82%E8%80%83-%E6%B8%B8%E6%88%8F%E6%B8%B2%E6%9F%93%E4%B8%8D%E6%98%AF%E8%BF%99%E6%A0%B7%E7%9A%84%E6%88%91%E5%85%88%E7%9D%A1%E4%BA%86-Knocker.md
+
 - 视频编号: 7721969875111371471
 - 作者: Knocker,抖音号77162086709
 - 发布: 2026-12-22 11:47:00 +08
-- 时长: 133秒,720×1280,下载文件video-play.mp4共9,727,464 B
-- 视频归档: 网盘#gemini/#下载的视频/渲染参考-游戏渲染不是这样的我先睡了-Knocker.mp4,文件夹 https://drive.google.com/drive/folders/1CooqqzgXwn0LcPoqATBKn20u_QYad-A7
-- 文章归档: 本仓文档/渲染参考-游戏渲染不是这样的我先睡了-Knocker.md
+- 时长: 133秒,720×1280,下载文件共9,727,464 B
+- 视频归档: 网盘#gemini/#下载的视频/渲染参考-游戏渲染不是这样的我先睡了-Knocker.mp4
+- 文章归档: Kenguba/xyzt-fds-game仓根目录文档/渲染参考-游戏渲染不是这样的我先睡了-Knocker.md
 
 ## 内容结构
 
